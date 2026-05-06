@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jingtian (Ricky) Zhang | Graduate Software Engineer Portfolio</title>
+    <meta
+      name="description"
+      content="Jingtian (Ricky) Zhang's portfolio website showcasing data analytics, software delivery, projects, and contact information."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./assets/styles.css" />
+  </head>
+  <body>
+    <div class="page-glow page-glow-left"></div>
+    <div class="page-glow page-glow-right"></div>
+
+    <header class="site-header">
+      <a class="brand" href="#top">Jingtian Zhang</a>
+      <nav class="nav">
+        <a href="#about" data-i18n="navAbout">About</a>
+        <a href="#skills" data-i18n="navSkills">Skills</a>
+        <a href="#work" data-i18n="navProjects">Projects</a>
+        <a href="#experience" data-i18n="navExperience">Experience</a>
+        <a href="#education" data-i18n="navEducation">Education</a>
+        <a href="#contact" data-i18n="navContact">Contact</a>
+      </nav>
+      <button
+        class="lang-toggle"
+        type="button"
+        aria-label="Switch language"
+        data-i18n="langToggle"
+      >
+        中文
+      </button>
+    </header>
+
+    <main id="top">
+      <section class="hero section">
+        <div class="hero-copy">
+          <p class="eyebrow" data-i18n="heroEyebrow">Graduate Software Engineer Portfolio</p>
+          <h1>
+            <span data-i18n="heroTitleLead">Software Engineer</span>
+            <strong data-i18n="heroTitleAccent">with data and product depth.</strong>
+          </h1>
+          <p class="hero-text" data-i18n="heroText">
+            Melbourne-based graduate candidate with production full-stack internship experience, strong CS fundamentals, and hands-on work across backend systems, web platforms, and data-driven products.
+          </p>
+
+          <div class="hero-actions">
+            <a class="button button-primary" href="#work" data-i18n="heroPrimary">View Projects</a>
+            <a
+              class="button button-secondary"
+              href="./assets/Jingtian_Ricky_Zhang_Resume_2026.docx"
+              download
+              data-i18n="heroSecondary"
+            >
+              Download Resume
+            </a>
+          </div>
+
+          <div class="quick-facts">
+            <article class="fact-card">
+              <p class="fact-label" data-i18n="fact1Label">Target Roles</p>
+              <p class="fact-value" data-i18n="fact1Value">Graduate Software Engineer / Backend Engineer / Full-Stack Engineer</p>
+            </article>
+            <article class="fact-card">
+              <p class="fact-label" data-i18n="fact2Label">Location</p>
+              <p class="fact-value" data-i18n="fact2Value">Melbourne, Australia</p>
+            </article>
+            <article class="fact-card">
+              <p class="fact-label" data-i18n="fact3Label">Strengths</p>
+              <p class="fact-value" data-i18n="fact3Value">Shipping features, backend logic, full-stack delivery</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="hero-side">
+          <section class="profile-photo-card">
+            <img src="./assets/Zhang_Jingtian.jpg" alt="Jingtian Zhang portrait" />
+          </section>
+
+          <aside class="hero-card">
+            <p class="card-label" data-i18n="cardLabel">Open To Work</p>
+            <h2 data-i18n="cardTitle">Graduate software engineering roles from late 2026 onward</h2>
+            <p class="hero-card-summary" data-i18n="cardText">
+              Best fit for teams that want an engineer who can build features end to end, work across backend and frontend, and communicate clearly with product-focused teams.
+            </p>
+            <ul class="hero-points">
+              <li data-i18n="point1">Java, Python, TypeScript, SQL, C</li>
+              <li data-i18n="point2">Next.js, Flutter, Supabase, Firebase, PostgreSQL</li>
+              <li data-i18n="point3">English, Mandarin, Cantonese</li>
+            </ul>
+            <div class="social-links">
+              <a href="https://www.linkedin.com/in/jingtianzhang816" target="_blank" rel="noreferrer">LinkedIn</a>
+              <a href="https://github.com/rickyzh816" target="_blank" rel="noreferrer">GitHub</a>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section id="about" class="section split-section reveal">
+        <div>
+          <p class="section-tag" data-i18n="aboutTag">Profile</p>
+          <h2 data-i18n="aboutTitle">A graduate engineer profile that is easier for hiring teams to trust quickly.</h2>
+        </div>
+        <div class="section-body">
+          <ul class="summary-list">
+            <li data-i18n="aboutItem1">Built production-facing web features, backend workflows, dashboards, and full-stack student projects across internship and university settings.</li>
+            <li data-i18n="aboutItem2">Strong fit for graduate software engineering roles that value implementation, debugging, systems thinking, and cross-functional collaboration.</li>
+            <li data-i18n="aboutItem3">Particularly interested in fintech, platform products, and engineering teams where software quality and business impact both matter.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="skills" class="section reveal">
+        <div class="section-head">
+          <p class="section-tag" data-i18n="skillsTag">Skills</p>
+          <h2 data-i18n="skillsTitle">The stack is grouped the way engineers and recruiters usually scan it.</h2>
+        </div>
+
+        <div class="project-grid skills-grid">
+          <article class="project-card accent-sand">
+            <p class="project-index" data-i18n="skillsCore">Core</p>
+            <h3 data-i18n="skillsCoreTitle">Programming</h3>
+            <p data-i18n="skillsCoreText">Java, Python, TypeScript, SQL, C, object-oriented design, algorithms, and debugging.</p>
+          </article>
+
+          <article class="project-card accent-coral">
+            <p class="project-index" data-i18n="skillsModels">Models</p>
+            <h3 data-i18n="skillsModelsTitle">Backend & Data</h3>
+            <p data-i18n="skillsModelsText">REST APIs, PostgreSQL, Supabase, Firebase, data modelling, analytics workflows, and machine learning integration.</p>
+          </article>
+
+          <article class="project-card accent-ink">
+            <p class="project-index" data-i18n="skillsBuild">Build</p>
+            <h3 data-i18n="skillsBuildTitle">Product Delivery</h3>
+            <p data-i18n="skillsBuildText">Next.js, Flutter, system integration, production bug fixing, Jira, Confluence, and cross-team delivery.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="work" class="section reveal">
+        <div class="section-head">
+          <p class="section-tag" data-i18n="projectsTag">Projects</p>
+          <h2 data-i18n="projectsTitle">These projects now read more like engineering evidence than portfolio decoration.</h2>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card accent-sand">
+            <p class="project-index">01</p>
+            <h3 data-i18n="project1Title">Predictive Analytics for Cyber Attack Prevention</h3>
+            <p class="project-meta" data-i18n="project1Meta">Python · Dash · Plotly · ARIMA · Isolation Forest</p>
+            <ul class="project-points">
+              <li data-i18n="project1Point1">Built a unified monitoring dashboard for cyberattack analysis, anomaly detection, and forecasting instead of keeping those capabilities in separate tools.</li>
+              <li data-i18n="project1Point2">Integrated GeoIP enrichment, Isolation Forest, and ARIMA into one workflow so users could move from raw patterns to prediction in the same interface.</li>
+              <li data-i18n="project1Point3">Improved usability and runtime performance with interactive maps, severity visualisation, callback optimisation, and modular architecture.</li>
+            </ul>
+          </article>
+
+          <article class="project-card accent-coral">
+            <p class="project-index">02</p>
+            <h3 data-i18n="project2Title">QX Web Company Directory & CRM Platform</h3>
+            <p class="project-meta" data-i18n="project2Meta">Next.js · TypeScript · Supabase · PostgreSQL</p>
+            <ul class="project-points">
+              <li data-i18n="project2Point1">Contributed to a production platform used by real clients, shipping admin and public-facing features instead of working on a mock internal project.</li>
+              <li data-i18n="project2Point2">Delivered CRUD flows, bilingual content support, ranking logic, and authentication checks across the CRM and directory system.</li>
+              <li data-i18n="project2Point3">Resolved build failures, environment issues, and inconsistent data behaviour to improve release stability and day-to-day usability.</li>
+            </ul>
+          </article>
+
+          <article class="project-card accent-ink">
+            <p class="project-index">03</p>
+            <h3 data-i18n="project3Title">NutriGenPlate iOS Health App</h3>
+            <p class="project-meta" data-i18n="project3Meta">Flutter · Python · Firebase · Gemini API · REST API</p>
+            <ul class="project-points">
+              <li data-i18n="project3Point1">Led full-stack development of an iOS health app that combined mobile UX, backend APIs, AI-based food recognition, and cloud data sync.</li>
+              <li data-i18n="project3Point2">Integrated Firebase, Gemini API, Sign in with Apple, Apple Pay, and HealthKit into one product flow closer to a commercial app than a classroom prototype.</li>
+              <li data-i18n="project3Point3">Designed a layered data management approach to support offline access, reliable synchronisation, and low-latency UI updates.</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section id="experience" class="section reveal">
+        <div class="section-head">
+          <p class="section-tag" data-i18n="experienceTag">Experience</p>
+          <h2 data-i18n="experienceTitle">The work history now supports an SDE interview narrative more directly.</h2>
+        </div>
+
+        <div class="timeline">
+          <article>
+            <span>2026</span>
+            <div>
+              <h3 data-i18n="timeline2026Title">Backend & Full-Stack Developer Intern, QX Tech</h3>
+              <p class="project-meta" data-i18n="timeline2026Meta">Next.js · TypeScript · Supabase · PostgreSQL</p>
+              <ul class="project-points compact-points">
+                <li data-i18n="timeline2026Point1">Shipped production-facing features across admin workflows and public-facing pages for a bilingual CRM and company directory platform.</li>
+                <li data-i18n="timeline2026Point2">Implemented CRUD logic, auth and access-control checks, content workflows, and backend-connected UI behaviour.</li>
+                <li data-i18n="timeline2026Point3">Resolved build, configuration, and data-consistency issues that directly affected release stability and client usage.</li>
+              </ul>
+            </div>
+          </article>
+          <article>
+            <span>2025</span>
+            <div>
+              <h3 data-i18n="timeline2025Title">Data Analyst Intern, BRR Technology Solutions</h3>
+              <p class="project-meta" data-i18n="timeline2025Meta">Python · Dash · Plotly · APIs · ML Workflows</p>
+              <ul class="project-points compact-points">
+                <li data-i18n="timeline2025Point1">Collected, cleaned, and processed data from APIs, spreadsheets, and datasets for repeatable downstream analysis.</li>
+                <li data-i18n="timeline2025Point2">Built dashboards, automation scripts, and machine learning workflows rather than stopping at one-off analysis outputs.</li>
+                <li data-i18n="timeline2025Point3">Strengthened software engineering habits in data-heavy environments through scripting, documentation, and reproducible delivery.</li>
+              </ul>
+            </div>
+          </article>
+          <article>
+            <span>2023-Now</span>
+            <div>
+              <h3 data-i18n="timeline2024Title">Leadership & Competitive Sport</h3>
+              <p data-i18n="timeline2024Text">Active in the University of Melbourne Chinese Cultural Association, a key player in Melbourne Metro football, and a competitive amateur tennis player with UTR 4.51.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="education" class="section split-section reveal">
+        <div>
+          <p class="section-tag" data-i18n="educationTag">Education</p>
+          <h2 data-i18n="educationTitle">Academic background kept separate so the work history stays credible.</h2>
+        </div>
+        <div class="section-body">
+          <div class="education-block">
+            <p class="edu-school">University of Melbourne</p>
+            <p data-i18n="educationDegree1">Master of Information Technology (Distributed Computing)</p>
+            <p data-i18n="educationTime1">March 2026 - Expected July 2027</p>
+          </div>
+          <div class="education-block">
+            <p class="edu-school">University of Melbourne</p>
+            <p data-i18n="educationDegree2">Bachelor of Science (Computing and Software Systems)</p>
+            <p data-i18n="educationTime2">February 2023 - December 2025</p>
+          </div>
+          <p data-i18n="educationNote">
+            Relevant coursework: Database Systems, Algorithms, Data Processing, Probability, Statistics, Object Oriented Software Development, Computer Systems, and IT Project.
+          </p>
+        </div>
+      </section>
+
+      <section class="section split-section reveal">
+        <div>
+          <p class="section-tag" data-i18n="extraTag">Signals</p>
+          <h2 data-i18n="extraTitle">These details support the “worth interviewing” judgment without distracting from engineering ability.</h2>
+        </div>
+        <div class="section-body">
+          <ul class="summary-list">
+            <li data-i18n="extraItem1">Metro football league first-team player in Melbourne, showing consistency, teamwork, and competitiveness.</li>
+            <li data-i18n="extraItem2">Active amateur tennis competitor with current UTR 4.51.</li>
+            <li data-i18n="extraItem3">Trilingual communication ability: English, Mandarin, and Cantonese.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="contact" class="section contact-section reveal">
+        <div>
+          <p class="section-tag" data-i18n="contactTag">Contact</p>
+          <h2 data-i18n="contactTitle">Ready for graduate software engineering, backend, and full-stack opportunities.</h2>
+        </div>
+        <div class="contact-card">
+          <p data-i18n="contactEmail">Email: rickyzh816@gmail.com</p>
+          <p data-i18n="contactPhone">Phone: (+61) 478 929 285</p>
+          <p data-i18n="contactLocation">Melbourne, VIC, Australia</p>
+          <p data-i18n="contactLinkedIn">LinkedIn: linkedin.com/in/jingtianzhang816</p>
+          <p data-i18n="contactGithub">GitHub: github.com/rickyzh816</p>
+          <a class="button button-primary" href="mailto:rickyzh816@gmail.com" data-i18n="contactButton">
+            Send an Interview Invitation
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© 2026 Jingtian (Ricky) Zhang</p>
+      <button class="theme-toggle" type="button" aria-label="Change color theme" data-i18n="themeButton">
+        Change Theme
+      </button>
+    </footer>
+
+    <script src="./assets/script.js"></script>
+  </body>
+</html>
