@@ -18,9 +18,9 @@ const translations = {
     navExperience: "Experience",
     navEducation: "Education",
     navContact: "Contact",
-    heroEyebrow: "Graduate Software Engineer Portfolio",
-    heroTitleLead: "Software Engineer",
-    heroTitleAccent: "with data and product depth.",
+    heroEyebrow: "Graduate Software Engineer",
+    heroTitleLead: "Backend and Full-Stack Engineer",
+    heroTitleAccent: "with product and data experience.",
     heroText:
       "Melbourne-based graduate candidate with production full-stack internship experience, strong CS fundamentals, and hands-on work across backend systems, web platforms, and data-driven products.",
     heroPrimary: "View Projects",
@@ -29,18 +29,18 @@ const translations = {
     fact1Value: "Graduate Software Engineer / Backend Engineer / Full-Stack Engineer",
     fact2Label: "Location",
     fact2Value: "Melbourne, Australia",
-    fact3Label: "Strengths",
-    fact3Value: "Shipping features, backend logic, full-stack delivery",
+    fact3Label: "Focus",
+    fact3Value: "Backend systems, full-stack delivery, product implementation",
     cardLabel: "Open To Work",
-    cardTitle: "Graduate software engineering roles from late 2026 onward",
+    cardTitle: "Available for graduate software engineering opportunities",
     cardText:
-      "Best fit for teams that want an engineer who can build features end to end, work across backend and frontend, and communicate clearly with product-focused teams.",
+      "Interested in backend, full-stack, and product engineering roles where clean implementation, debugging, and end-to-end delivery matter.",
     point1: "Java, Python, TypeScript, SQL, C",
     point2: "Next.js, Flutter, Supabase, Firebase, PostgreSQL",
     point3: "English, Mandarin, Cantonese",
     aboutTag: "Profile",
     aboutTitle:
-      "A graduate engineer profile that is easier for hiring teams to trust quickly.",
+      "Melbourne-based graduate engineer with hands-on internship and project delivery experience.",
     aboutItem1:
       "Built production-facing web features, backend workflows, dashboards, and full-stack student projects across internship and university settings.",
     aboutItem2:
@@ -49,7 +49,7 @@ const translations = {
       "Particularly interested in fintech, platform products, and engineering teams where software quality and business impact both matter.",
     skillsTag: "Skills",
     skillsTitle:
-      "The stack is grouped the way engineers and recruiters usually scan it.",
+      "Languages, frameworks, and tools used across internships and university projects.",
     skillsCore: "Core",
     skillsCoreTitle: "Programming",
     skillsCoreText:
@@ -64,7 +64,7 @@ const translations = {
       "Next.js, Flutter, system integration, production bug fixing, Jira, Confluence, and cross-team delivery.",
     projectsTag: "Projects",
     projectsTitle:
-      "These projects now read more like engineering evidence than portfolio decoration.",
+      "Selected projects across analytics, web platforms, and mobile applications.",
     project1Title: "Predictive Analytics for Cyber Attack Prevention",
     project1Meta: "Python · Dash · Plotly · ARIMA · Isolation Forest",
     project1Point1:
@@ -91,7 +91,7 @@ const translations = {
       "Designed a layered data management approach to support offline access, reliable synchronisation, and low-latency UI updates.",
     experienceTag: "Experience",
     experienceTitle:
-      "The work history now supports an SDE interview narrative more directly.",
+      "Professional experience in software delivery, debugging, and data-intensive workflows.",
     timeline2026Title: "Backend & Full-Stack Developer Intern, QX Tech",
     timeline2026Meta: "Next.js · TypeScript · Supabase · PostgreSQL",
     timeline2026Point1:
@@ -113,7 +113,7 @@ const translations = {
       "Active in the University of Melbourne Chinese Cultural Association, a key player in Melbourne Metro football, and a competitive amateur tennis player with UTR 4.51.",
     educationTag: "Education",
     educationTitle:
-      "Academic background stays separate so the engineering work history remains clear and credible.",
+      "University of Melbourne education background and computing coursework.",
     educationDegree1: "Master of Information Technology (Distributed Computing)",
     educationTime1: "March 2026 - Expected July 2027",
     educationDegree2: "Bachelor of Science (Computing and Software Systems)",
@@ -122,14 +122,14 @@ const translations = {
       "Relevant coursework: Database Systems, Algorithms, Data Processing, Probability, Statistics, Object Oriented Software Development, Computer Systems, and IT Project.",
     extraTag: "Signals",
     extraTitle:
-      "These details support the “worth interviewing” judgment without distracting from engineering ability.",
+      "Leadership, teamwork, and communication outside technical work.",
     extraItem1:
       "Metro football league first-team player in Melbourne, showing consistency, teamwork, and competitiveness.",
     extraItem2: "Active amateur tennis competitor with current UTR 4.51.",
     extraItem3: "Trilingual communication ability: English, Mandarin, and Cantonese.",
     contactTag: "Contact",
     contactTitle:
-      "Ready for graduate software engineering, backend, and full-stack opportunities.",
+      "Open to graduate software engineering, backend, and full-stack roles.",
     contactEmail: "Email: rickyzh816@gmail.com",
     contactPhone: "Phone: (+61) 478 929 285",
     contactLocation: "Melbourne, VIC, Australia",
@@ -149,9 +149,9 @@ const translations = {
     navExperience: "经历",
     navEducation: "教育",
     navContact: "联系",
-    heroEyebrow: "软件工程求职主页",
-    heroTitleLead: "软件工程方向",
-    heroTitleAccent: "兼具数据和产品理解。",
+    heroEyebrow: "毕业生软件工程师",
+    heroTitleLead: "后端与全栈工程方向",
+    heroTitleAccent: "具备产品与数据项目经验。",
     heroText:
       "目前在墨尔本，拥有生产级全栈实习经验和扎实的计算机基础，做过后端系统、Web 平台和数据驱动型产品。",
     heroPrimary: "查看项目",
@@ -160,18 +160,18 @@ const translations = {
     fact1Value: "毕业生软件工程师 / 后端工程师 / 全栈工程师",
     fact2Label: "所在城市",
     fact2Value: "墨尔本，澳大利亚",
-    fact3Label: "核心优势",
-    fact3Value: "功能交付、后端逻辑、全栈实现",
+    fact3Label: "关注方向",
+    fact3Value: "后端系统、全栈交付、产品实现",
     cardLabel: "正在求职",
-    cardTitle: "可申请 2026 年末起的软件工程岗位",
+    cardTitle: "可申请毕业生软件工程相关岗位",
     cardText:
-      "适合需要工程师能够端到端交付功能、覆盖前后端并与产品团队顺畅沟通的团队。",
+      "关注后端、全栈和产品工程岗位，重视实现质量、调试能力和端到端交付。",
     point1: "Java、Python、TypeScript、SQL、C",
     point2: "Next.js、Flutter、Supabase、Firebase、PostgreSQL",
     point3: "英语、普通话、粤语",
     aboutTag: "个人概况",
     aboutTitle:
-      "从招聘方视角看，现在这个简介更像一位值得进入面试的软件工程毕业生。",
+      "墨尔本毕业生工程师，具备实习经历与项目交付经验。",
     aboutItem1:
       "做过真实生产环境中的 Web 功能开发、后端流程、仪表盘和全栈学生项目。",
     aboutItem2:
@@ -180,7 +180,7 @@ const translations = {
       "重点关注金融科技、平台型产品，以及同时看重软件质量和业务影响的工程团队。",
     skillsTag: "技能",
     skillsTitle:
-      "技能分组也改成了工程团队和招聘方更常见的阅读方式。",
+      "覆盖实习与大学项目中使用的语言、框架与工具。",
     skillsCore: "核心",
     skillsCoreTitle: "编程能力",
     skillsCoreText:
@@ -194,7 +194,7 @@ const translations = {
     skillsBuildText:
       "Next.js、Flutter、系统集成、生产问题修复、Jira、Confluence 和跨团队交付。",
     projectsTag: "项目",
-    projectsTitle: "项目现在更像工程能力证据，而不是单纯展示页。",
+    projectsTitle: "代表项目覆盖分析系统、Web 平台与移动应用。",
     project1Title: "网络攻击预测分析系统",
     project1Meta: "Python · Dash · Plotly · ARIMA · Isolation Forest",
     project1Point1:
@@ -220,7 +220,7 @@ const translations = {
     project3Point3:
       "设计分层数据管理方案，支持离线访问、可靠同步和低延迟界面更新。",
     experienceTag: "经历",
-    experienceTitle: "这段经历现在更直接支持软件工程方向的面试叙事。",
+    experienceTitle: "实习经历覆盖软件交付、调试与数据密集型工作流。",
     timeline2026Title: "QX Tech 后端与全栈开发实习生",
     timeline2026Meta: "Next.js · TypeScript · Supabase · PostgreSQL",
     timeline2026Point1:
@@ -241,7 +241,7 @@ const translations = {
     timeline2024Text:
       "参与墨尔本大学中国学生文化协会活动工作，同时长期参加墨尔本 Metro 足球联赛，并以业余身份参加 UTR 网球比赛，当前 UTR 为 4.51。",
     educationTag: "教育",
-    educationTitle: "教育背景单独放置后，工程经历会更清楚、更可信。",
+    educationTitle: "墨尔本大学教育背景与相关计算机课程。",
     educationDegree1: "信息技术硕士（分布式计算）",
     educationTime1: "2026 年 3 月 - 预计 2027 年 7 月",
     educationDegree2: "理学学士（计算与软件系统）",
@@ -250,13 +250,13 @@ const translations = {
       "相关课程包括数据库系统、算法、数据处理、概率统计、面向对象软件开发、计算机系统和 IT 项目。",
     extraTag: "补充信号",
     extraTitle:
-      "这些细节能增加“值得给面试机会”的判断，而不会喧宾夺主。",
+      "技术之外的领导力、协作能力与沟通能力。",
     extraItem1:
       "在墨尔本 Metro 足球联赛中担任主力，体现稳定投入、团队协作和竞争意识。",
     extraItem2: "长期参加业余网球比赛，当前 UTR 为 4.51。",
     extraItem3: "具备英语、普通话、粤语三语沟通能力。",
     contactTag: "联系",
-    contactTitle: "目前可以申请毕业生软件工程、后端和全栈相关机会。",
+    contactTitle: "目前可申请毕业生软件工程、后端与全栈相关岗位。",
     contactEmail: "邮箱：rickyzh816@gmail.com",
     contactPhone: "电话：(+61) 478 929 285",
     contactLocation: "地点：Melbourne, VIC, Australia",
